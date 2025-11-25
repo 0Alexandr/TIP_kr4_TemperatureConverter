@@ -1,0 +1,66 @@
+:root {
+  --primary-color: #4a6fa5;
+  --primary-hover: #385d8a;
+  --background-color: #f5f7fa;
+  --text-color: #333;
+  --input-border: #ccc;
+  --input-focus: #4a6fa5;
+}
+
+.converter-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.converter-container h1 {
+  text-align: center;
+  color: var(--primary-color);
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: var(--input-focus);
+  box-shadow: 0 0 0 2px rgba(74, 111, 165, 0.2);
+}
+
+.hint {
+  margin-top: 25px;
+  padding: 10px;
+  background-color: #eef5ff;
+  border-radius: 6px;
+  border-left: 4px solid var(--primary-color);
+}
+
+.hint p {
+  margin: 0;
+  font-size: 0.9em;
+  color: #555;
+}
